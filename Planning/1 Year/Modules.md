@@ -11,5 +11,5 @@ tags:
 - [x] Module 6  ⏳2026-10-18 7 days ✅ 2026-12-04
 - [x] Module 7 ⏳2026-10-25 7 days ✅ 2026-12-04
 - [x] Module 8 ⏳2026-10-25 7 days ✅ 2026-12-04
-- [x] Specialist Module 7 days 📅 2026-11-15 ✅ 2026-12-04
+- [x] Innovation Module H - Offensive Cyber Security 7 days 📅 2026-11-15 ✅ 2026-12-04
 - [x] Overall Journal Reflection 21 days ✅ 2026-12-04
