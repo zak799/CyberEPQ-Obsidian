@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mermaid GANTT example.md",
+                "file": "Planning/Essay Planning.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mermaid GANTT example"
+              "title": "Essay Planning"
             }
           }
         ],
@@ -126,7 +126,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Mermaid GANTT example.md",
+                "file": "Planning/Essay Planning.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -192,6 +192,7 @@
   },
   "active": "070b10e5f284e2a8",
   "lastOpenFiles": [
+    "Mermaid GANTT example.md",
     "Planning/Externals/Journal Word Doc Template.docx",
     "Planning/Externals/Journal Word Doc Template.docx.crdownload",
     "Planning/Externals/WHK8878 Production Log.docx",
@@ -203,7 +204,6 @@
     "Planning/1 Year/Modules.md",
     "Planning/1 Year/Planning Tasks.md",
     "Planning/1 Year/Project Execution.md",
-    "Mermaid GANTT example.md",
     "Marking thingies/PPB.md",
     "Lessons/Spare Bits.md",
     "Lessons/ROIP Brainstorming 1.md",
@@ -236,7 +236,6 @@
     "Output/1 - Outline how the course works.pdf",
     "Output/Previous Titles.pdf",
     "Marking thingies",
-    "Output/7 - PPA Draft & Planning.pdf",
     "Images/CyberEPQ - W06 - Referencing_1.png"
   ]
 }
