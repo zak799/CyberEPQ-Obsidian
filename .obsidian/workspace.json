@@ -11,12 +11,14 @@
             "id": "6e4cc1913eb3aabe",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "Images/Pasted image 20260707140549.jpg"
+                "file": "Planning/1 Year/Modules.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "Pasted image 20260707140549"
+              "icon": "lucide-file",
+              "title": "Modules"
             }
           },
           {
@@ -25,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Mermaid GANTT example.md",
+                "file": "Planning/1 Year/GANTT - Template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Mermaid GANTT example"
+              "title": "GANTT - Template"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -123,7 +126,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Images/Pasted image 20260707140549.jpg",
+                "file": "Planning/1 Year/GANTT - Template.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,39 +190,40 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "6e4cc1913eb3aabe",
+  "active": "cbeecc6af2ada696",
   "lastOpenFiles": [
+    "Planning/1 Year/Modules.md",
+    "Planning/1 Year/Planning Tasks.md",
+    "Planning/1 Year/GANTT - Template.md",
+    "Planning/1 Year/Project Execution.md",
+    "Mermaid GANTT example.md",
+    "Marking thingies/PPB.md",
+    "Lessons/Spare Bits.md",
+    "Lessons/ROIP Brainstorming 1.md",
+    "Lessons/Essay Writing Task.md",
+    "Lessons/Do Now.md",
     "Lessons/CyberEPQ Webinar.md",
+    "Lessons/7 - PPA & Planning.md",
+    "Lessons/8 - PPB Meetings.md",
+    "Lessons/9 - Get On With It.md",
+    "Lessons/10 - Planning Review.md",
+    "Lessons/16 - Presentation Planning.md",
+    "Planning/Essay Planning.md",
+    "SOW/GANTT.md",
     "Images/Pasted image 20260707140549.jpg",
     "Images/Pasted image 20261125120725.png",
     "Images/Pasted image 20261008120011.png",
     "Images/Pasted image 20260916142417.png",
     "Images/Pasted image 20260916141356.png",
     "Images/Pasted image 20260916112043.png",
-    "Lessons/8 - PPB Meetings.md",
-    "Lessons/7 - PPA & Planning.md",
     "Tier 3 copy.md",
     "Lessons/11 - Essay Intro Exercise.md",
-    "Lessons/10 - Planning Review.md",
     "Lessons/18 - End of Project Paperwork.md",
     "Lessons/17 - Presentations.md",
-    "Lessons/16 - Presentation Planning.md",
     "Lessons/15 - Essay Writing.md",
     "Lessons/14 - Mid Project Review.md",
     "Lessons/13 - Essay Planning.md",
     "Lessons/12 - Essay Conclusion Exercise.md",
-    "Lessons/9 - Get On With It.md",
-    "Lessons/Get On With It.md",
-    "Mermaid GANTT example.md",
-    "Lessons/ROIP Brainstorming.md",
-    "Markdown Pl.md",
-    "Planning/1 Year/GANTT - Template.md",
-    "Lessons/4 - Production Log Setup & ROIP.md",
-    "Lessons/7 - PPA Draft & Planning.md",
-    "Lessons/5 - Research & ROIP Prep.md",
-    "Lessons/Previous Titles.md",
-    "Lessons/6 - ROIP & Meetings.md",
-    "CyberEPQ Project Titles/2019-20.md",
     "Images/Pasted image 20261104123621.png",
     "Images/Pasted image 20260930122145.png",
     "Images/Pasted image 20260923121223.png",

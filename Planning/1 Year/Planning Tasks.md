@@ -1,6 +1,6 @@
-- [ ] Research 14 days ⏳ 2026-11-08
-- [ ] Record of Initial Planning 7 days ⏳ 2026-11-15 📅 2026-11-23
-- [ ] Draft Project Proposal A & Plan 7 days 🆔 zzs98s
-- [ ] Project Proposal A & Plan 7 days 🆔 nv1bir ⛔ zzs98s
+- [x] Research 14 days ⏳ 2026-11-08 ✅ 2026-12-04
+- [x] Record of Initial Planning 7 days ⏳ 2026-11-15 📅 2026-11-23 ✅ 2026-12-04
+- [x] Draft Project Proposal A & Plan 7 days 🆔 zzs98s ✅ 2026-12-04
+- [x] Project Proposal A & Plan 7 days 🆔 nv1bir ⛔ zzs98s ✅ 2026-12-04
 - [ ] Project Proposal A & Plan - Submission ⛔ lcuy5s 📅 2026-12-11
 - [ ] Project Proposal approvals (PPC) to schools 📅 2027-01-11
