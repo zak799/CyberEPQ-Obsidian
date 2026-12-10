@@ -22,6 +22,16 @@
             }
           },
           {
+            "id": "a8753ea926cc58d2",
+            "type": "leaf",
+            "state": {
+              "type": "dataview-serializer-whats-new",
+              "state": {},
+              "icon": "sparkles",
+              "title": "What's new: Dataview Serializer 3.9.0"
+            }
+          },
+          {
             "id": "cbeecc6af2ada696",
             "type": "leaf",
             "state": {
@@ -183,7 +193,6 @@
       "canvas:Create new canvas": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "task-board:Open task board": false,
       "mermaid-tools:Open Mermaid Toolbar": false,
       "slides-extended:Show slide preview": false,
       "obsidian42-brat:BRAT": false
