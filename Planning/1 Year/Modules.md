@@ -2,14 +2,14 @@
 tags:
   - gantt
 ---
-- [x] Module 0 ⏳2026-09-13 7 days ✅ 2026-12-04
-- [x] Module 1 ⏳2026-09-20  7 days ✅ 2026-12-04
-- [x] Module 2 7 days ✅ 2026-12-04
-- [x] Module 3 7 days ✅ 2026-12-04
-- [x] Module 4 7 days ✅ 2026-12-04
-- [x] Module 5 7 days ✅ 2026-12-04
-- [x] Module 6  ⏳2026-10-18 7 days ✅ 2026-12-04
-- [x] Module 7 ⏳2026-10-25 7 days ✅ 2026-12-04
-- [x] Module 8 ⏳2026-10-25 7 days ✅ 2026-12-04
-- [x] Innovation Module H - Offensive Cyber Security 7 days 📅 2026-11-15 ✅ 2026-12-04
-- [x] Overall Journal Reflection 21 days ✅ 2026-12-04
+- [x] Module 0 ⏳2026-09-13 7 days 
+- [x] Module 1 ⏳2026-09-20  7 days 
+- [x] Module 2 7 days 
+- [x] Module 3 7 days 
+- [x] Module 4 7 days 
+- [x] Module 5 7 days 
+- [x] Module 6  ⏳2026-10-18 7 days
+- [x] Module 7 ⏳2026-10-25 7 days
+- [x] Module 8 ⏳2026-10-25 7 days
+- [x] Specialist Module 7 days 📅 2026-11-15
+- [x] Overall Journal Reflection 21 days
